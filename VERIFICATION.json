@@ -1,0 +1,14 @@
+{
+ "command": "python3 -m cain_products selftest evidence-cloud",
+ "result": "5 checks pass",
+ "checks": [
+  "root_changes_per_item",
+  "inclusion_verifies",
+  "forged_item_fails",
+  "tenants_isolated",
+  "path_escape_refused"
+ ],
+ "example_command": "python3 -m cain_products run evidence-cloud --input example/input.json",
+ "example_result": "see output.json",
+ "evidence_class": "MEASURED_LOCAL_SOURCE_WITHHELD"
+}
